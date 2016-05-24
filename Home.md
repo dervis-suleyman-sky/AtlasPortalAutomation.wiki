@@ -1,0 +1,25 @@
+Welcome to the AtlasPortalAutomation wiki!
+
+Latest version of Portal is v0.8.3 however the test is v0.7.3, we need the latest
+
+Pre-req:
+
+pip install httpclient
+pip install lxml
+pip install mongo
+pip install pymongo
+pip install pysftp
+pip install pytest
+pip install pytest-html
+pip install selenium
+
+Todo:
+* Upload images
+* Single Non episodic create asset
+* update .mxf code to rename the mxf during drop
+* create series repo page
+* create channel
+* complete season repo page
+* Automate the creation of a basic season
+* Need to look into what testing the main areas of testing are.
+
