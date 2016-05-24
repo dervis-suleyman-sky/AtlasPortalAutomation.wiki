@@ -14,6 +14,7 @@ pip install pytest-html
 pip install selenium
 
 Todo:
+* create test_.py files for each test set in QC and begin Automating test case's which do not require an asset to to go E2E
 * Upload images
 * Single Non episodic create asset
 * update .mxf code to rename the mxf during drop
