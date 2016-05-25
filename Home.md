@@ -17,11 +17,14 @@ Pre-req:
 Todo:
 * create test_.py files for each test set in QC and begin Automating test case's which do not require an asset to to go E2E
 * Upload images
-* Single Non episodic create asset
-* update .mxf code to rename the mxf during drop
-* create series repo page
-* create channel
-* complete season repo page
-* Automate the creation of a basic season
+* Todo - Single Non episodic create asset
+* Todo - update .mxf code to rename the mxf during drop
+* Done - create series repo page
+* Todo - create channel
+* Done - season repo page
+* Todo - Automate the creation of a basic season
 * Need to look into what testing the main areas of testing are.
+* Todo - Automate existing QC test cases
+
+
 
