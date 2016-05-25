@@ -5,14 +5,14 @@ Latest version of Portal is now V0.8.3
 
 Pre-req:
 
-pip install httpclient
-pip install lxml
-pip install mongo
-pip install pymongo
-pip install pysftp
-pip install pytest
-pip install pytest-html
-pip install selenium
+* pip install httpclient
+* pip install lxml
+* pip install mongo
+* pip install pymongo
+* pip install pysftp
+* pip install pytest
+* pip install pytest-html
+* pip install selenium
 
 Todo:
 * create test_.py files for each test set in QC and begin Automating test case's which do not require an asset to to go E2E
