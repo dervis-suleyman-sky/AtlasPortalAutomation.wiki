@@ -1,6 +1,7 @@
 Welcome to the AtlasPortalAutomation wiki!
 
 Latest version of Portal is v0.8.3 however the test is v0.7.3, we need the latest
+Latest version of Portal is now V0.8.3
 
 Pre-req:
 
