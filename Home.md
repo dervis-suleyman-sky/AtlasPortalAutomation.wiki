@@ -14,6 +14,7 @@ Pre-req:
 * pip install pytest-html
 * pip install selenium
 * pip install SendKeys
+* pip install openpyxml
 
 Todo:
 * create test_.py files for each test set in QC and begin Automating test case's which do not require an asset to to go E2E
