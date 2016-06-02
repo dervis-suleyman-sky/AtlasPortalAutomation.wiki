@@ -23,9 +23,10 @@ Todo:
 * Todo - Single Non episodic create asset
 * Todo - update .mxf code to rename the mxf during drop
 * Done - create series repo page
+* Done - automate the creation of a series
 * Todo - create channel
 * Done - season repo page
-* Todo - Automate the creation of a basic season
+* Done - Automate the creation of a basic season
 * Need to look into what testing the main areas of testing are.
 * Todo - Automate existing QC test cases
 
