@@ -14,7 +14,7 @@ Pre-req:
 * pip install pytest-html
 * pip install selenium
 * pip install SendKeys
-* pip install openpyxml
+* pip install openpyxl
 * pip install xlrd
 
 Todo:
